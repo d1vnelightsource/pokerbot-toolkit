@@ -1,0 +1,29 @@
+{
+  "stage": "finals",
+  "matches": 100,
+  "distinct_matches": 100,
+  "hands_each": 1000,
+  "matches_with_failures": 0,
+  "failure_rate_95": [
+    0.0,
+    0.03699
+  ],
+  "failures": {},
+  "wins": 0,
+  "win_rate_95": [
+    0.0,
+    0.037
+  ],
+  "slowest_decision_s": 0.4056,
+  "longest_match_s": 7.978,
+  "mean_match_s": 5.741,
+  "reports_found": 100,
+  "decisions": 239369,
+  "ok": 13718,
+  "repaired": 1051,
+  "fallback": 224600,
+  "errors": 101882,
+  "hard_stops": 3351,
+  "rested": 0,
+  "wrapper_errors": 0
+}

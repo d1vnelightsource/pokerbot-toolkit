@@ -1,0 +1,22 @@
+bot.py against each opponent (95% intervals)
+
+opponent                     matches  match win rate          chips per hand             s/match   slowest fallbacks problems
+tight                             50   94.0%  [81.2%, 100.0%]   +25.8  [ +20.7,  +30.9]     2.19   30.0 ms         0        0
+random                            50  100.0%  [88.7%, 100.0%]  +307.4  [+293.5, +321.3]     8.69   39.4 ms         0        0
+caller                            50  100.0%  [88.7%, 100.0%]  +929.9  [+911.6, +948.3]    14.34   51.8 ms         0        0
+template                          50  100.0%  [88.7%, 100.0%] +2456.7  [+2454.7, +2458.7]   11.51   43.0 ms         0        0
+maniac                            50  100.0%  [88.7%, 100.0%]  +618.5  [+591.9, +645.1]    10.52   34.9 ms         0        0
+bluff_heavy                       50  100.0%  [88.7%, 100.0%]  +133.3  [+119.5, +147.2]     9.80   28.5 ms         0        0
+adaptive                          50  100.0%  [88.7%, 100.0%]  +254.3  [+241.4, +267.3]    10.13   33.4 ms         0        0
+deceiver                          50  100.0%  [88.7%, 100.0%]  +119.2  [+112.6, +125.9]    10.27   46.0 ms         0        0
+pot_odds                          50  100.0%  [88.7%, 100.0%]   +71.6  [ +64.6,  +78.5]    10.68   25.3 ms         0        0
+regulars                          50  100.0%  [88.7%, 100.0%]  +136.4  [ +93.9, +178.9]     8.42   35.4 ms         0        0
+v01_prelims_check_call            50  100.0%  [88.7%, 100.0%]  +929.9  [+911.6, +948.3]    13.31   28.4 ms         0        0
+v02_prelims_pot_odds              50  100.0%  [88.7%, 100.0%]   +71.6  [ +64.6,  +78.5]    10.68   25.3 ms         0        0
+v03_prelims_core                  50  100.0%  [88.7%, 100.0%]   +88.6  [ +78.9,  +98.4]     3.66   49.7 ms         0        0
+
+Worst matchup: tight, 94.0% of matches won, +25.8 chips per hand.
+Significantly above 50% against 13 of 13 opponents.
+Slowest reply 51.8 ms, longest average match 14.34 s, 0 fallbacks.
+
+650 matches of 1,000 hands on 'check' seeds, full effort, 1858 s (finished pairs are cached).

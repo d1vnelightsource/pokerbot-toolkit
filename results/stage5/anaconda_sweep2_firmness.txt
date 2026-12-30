@@ -1,0 +1,8 @@
+                                                         v02_anaconda_core                      regulars                      pot_oddsbots.blueprint_bot:BlueprintBot         average
+as it is                                         100%   +116.2 [ +87,+146]        83%   +103.6 [ +15,+192]       100%    +62.5 [ +49, +76]        67%     +0.9 [  -6,  +8]   87.5%    +70.8
+Anaconda.firmness=0.05                            67%   -125.0 ± 36.2           100%    -21.1 ± 62.0           100%    +10.8 ± 18.3           100%    +12.2 ±  6.9       91.7%    -30.8
+Anaconda.firmness=0.12                            42%   -131.9 ± 30.1           100%    -36.5 ± 58.4           100%     -0.4 ± 30.5            92%    +11.3 ±  9.4       83.3%    -39.4
+Anaconda.firmness=0.3                             42%   -143.3 ± 20.5           100%    -32.6 ± 57.1           100%    +13.2 ± 26.0           100%    +12.1 ±  6.4       85.4%    -37.7
+Anaconda.firmness=0.8                             17%   -163.7 ± 12.7           100%    -42.8 ± 56.9           100%     +4.3 ± 28.2           100%    +12.6 ±  6.2       79.2%    -47.4
+
+6 pairs of matches each, 'tune' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

@@ -1,0 +1,6 @@
+eval7==0.1.10
+numpy>=1.26,<3
+pyparsing==3.3.2
+future==1.0.0
+pytest
+greenlet

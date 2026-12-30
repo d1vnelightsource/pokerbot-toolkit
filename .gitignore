@@ -1,0 +1,13 @@
+# Third-party material: fetched, never committed (the repo has no licence file)
+reference/
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.glog
+*.plog
+build/
+# The organisers' files must never be uploaded
+*.zip
+# Not for publication
+private/

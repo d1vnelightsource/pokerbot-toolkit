@@ -1,0 +1,722 @@
+[
+ {
+  "opponent": "as our model expects",
+  "street": "flop",
+  "facing_bet": false,
+  "error_ignoring_action": 0.199,
+  "gain_by_trust": {
+   "0.25": [
+    0.0075,
+    0.0013
+   ],
+   "0.5": [
+    0.0126,
+    0.0026
+   ],
+   "0.75": [
+    0.0157,
+    0.0038
+   ],
+   "1.0": [
+    0.0166,
+    0.0051
+   ]
+  }
+ },
+ {
+  "opponent": "as our model expects",
+  "street": "flop",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1963,
+  "gain_by_trust": {
+   "0.25": [
+    0.0093,
+    0.0015
+   ],
+   "0.5": [
+    0.0161,
+    0.0028
+   ],
+   "0.75": [
+    0.0204,
+    0.0041
+   ],
+   "1.0": [
+    0.0221,
+    0.0054
+   ]
+  }
+ },
+ {
+  "opponent": "as our model expects",
+  "street": "turn",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1826,
+  "gain_by_trust": {
+   "0.25": [
+    0.0116,
+    0.0016
+   ],
+   "0.5": [
+    0.0197,
+    0.0031
+   ],
+   "0.75": [
+    0.0246,
+    0.0046
+   ],
+   "1.0": [
+    0.0261,
+    0.006
+   ]
+  }
+ },
+ {
+  "opponent": "as our model expects",
+  "street": "turn",
+  "facing_bet": true,
+  "error_ignoring_action": 0.179,
+  "gain_by_trust": {
+   "0.25": [
+    0.014,
+    0.0019
+   ],
+   "0.5": [
+    0.0242,
+    0.0035
+   ],
+   "0.75": [
+    0.0304,
+    0.0051
+   ],
+   "1.0": [
+    0.0325,
+    0.0066
+   ]
+  }
+ },
+ {
+  "opponent": "as our model expects",
+  "street": "river",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1552,
+  "gain_by_trust": {
+   "0.25": [
+    0.0196,
+    0.0019
+   ],
+   "0.5": [
+    0.0337,
+    0.0036
+   ],
+   "0.75": [
+    0.0423,
+    0.0053
+   ],
+   "1.0": [
+    0.0455,
+    0.007
+   ]
+  }
+ },
+ {
+  "opponent": "as our model expects",
+  "street": "river",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1412,
+  "gain_by_trust": {
+   "0.25": [
+    0.0248,
+    0.0023
+   ],
+   "0.5": [
+    0.0425,
+    0.0044
+   ],
+   "0.75": [
+    0.0533,
+    0.0061
+   ],
+   "1.0": [
+    0.057,
+    0.0077
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "flop",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1988,
+  "gain_by_trust": {
+   "0.25": [
+    0.0071,
+    0.0012
+   ],
+   "0.5": [
+    0.0122,
+    0.0024
+   ],
+   "0.75": [
+    0.0153,
+    0.0037
+   ],
+   "1.0": [
+    0.0167,
+    0.0048
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "flop",
+  "facing_bet": true,
+  "error_ignoring_action": 0.2006,
+  "gain_by_trust": {
+   "0.25": [
+    0.011,
+    0.0012
+   ],
+   "0.5": [
+    0.0199,
+    0.0024
+   ],
+   "0.75": [
+    0.0269,
+    0.0034
+   ],
+   "1.0": [
+    0.0321,
+    0.0044
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "turn",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1825,
+  "gain_by_trust": {
+   "0.25": [
+    0.0105,
+    0.0015
+   ],
+   "0.5": [
+    0.018,
+    0.003
+   ],
+   "0.75": [
+    0.0225,
+    0.0044
+   ],
+   "1.0": [
+    0.0238,
+    0.0058
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "turn",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1858,
+  "gain_by_trust": {
+   "0.25": [
+    0.0174,
+    0.0016
+   ],
+   "0.5": [
+    0.0315,
+    0.0031
+   ],
+   "0.75": [
+    0.0424,
+    0.0043
+   ],
+   "1.0": [
+    0.05,
+    0.0055
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "river",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1552,
+  "gain_by_trust": {
+   "0.25": [
+    0.0181,
+    0.0018
+   ],
+   "0.5": [
+    0.0311,
+    0.0035
+   ],
+   "0.75": [
+    0.0391,
+    0.0052
+   ],
+   "1.0": [
+    0.0421,
+    0.0067
+   ]
+  }
+ },
+ {
+  "opponent": "tight",
+  "street": "river",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1664,
+  "gain_by_trust": {
+   "0.25": [
+    0.0313,
+    0.0021
+   ],
+   "0.5": [
+    0.0563,
+    0.0038
+   ],
+   "0.75": [
+    0.0751,
+    0.0051
+   ],
+   "1.0": [
+    0.0876,
+    0.006
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "flop",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1989,
+  "gain_by_trust": {
+   "0.25": [
+    0.003,
+    0.0014
+   ],
+   "0.5": [
+    0.0038,
+    0.0027
+   ],
+   "0.75": [
+    0.0021,
+    0.004
+   ],
+   "1.0": [
+    -0.0016,
+    0.0054
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "flop",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1981,
+  "gain_by_trust": {
+   "0.25": [
+    0.0056,
+    0.0019
+   ],
+   "0.5": [
+    0.0069,
+    0.0037
+   ],
+   "0.75": [
+    0.004,
+    0.0056
+   ],
+   "1.0": [
+    -0.0028,
+    0.0075
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "turn",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1824,
+  "gain_by_trust": {
+   "0.25": [
+    0.0049,
+    0.0017
+   ],
+   "0.5": [
+    0.0063,
+    0.0033
+   ],
+   "0.75": [
+    0.0044,
+    0.005
+   ],
+   "1.0": [
+    -0.0009,
+    0.0066
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "turn",
+  "facing_bet": true,
+  "error_ignoring_action": 0.182,
+  "gain_by_trust": {
+   "0.25": [
+    0.0088,
+    0.0023
+   ],
+   "0.5": [
+    0.0114,
+    0.0045
+   ],
+   "0.75": [
+    0.0079,
+    0.0068
+   ],
+   "1.0": [
+    -0.0019,
+    0.0091
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "river",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1552,
+  "gain_by_trust": {
+   "0.25": [
+    0.009,
+    0.0021
+   ],
+   "0.5": [
+    0.0122,
+    0.0042
+   ],
+   "0.75": [
+    0.0098,
+    0.0062
+   ],
+   "1.0": [
+    0.0017,
+    0.0083
+   ]
+  }
+ },
+ {
+  "opponent": "bluff-heavy",
+  "street": "river",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1479,
+  "gain_by_trust": {
+   "0.25": [
+    0.0171,
+    0.0028
+   ],
+   "0.5": [
+    0.0244,
+    0.0054
+   ],
+   "0.75": [
+    0.0219,
+    0.008
+   ],
+   "1.0": [
+    0.0094,
+    0.0107
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "flop",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1988,
+  "gain_by_trust": {
+   "0.25": [
+    0.001,
+    0.0015
+   ],
+   "0.5": [
+    -0.0005,
+    0.0029
+   ],
+   "0.75": [
+    -0.0044,
+    0.0043
+   ],
+   "1.0": [
+    -0.0108,
+    0.0058
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "flop",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1978,
+  "gain_by_trust": {
+   "0.25": [
+    0.0009,
+    0.0023
+   ],
+   "0.5": [
+    -0.0045,
+    0.0045
+   ],
+   "0.75": [
+    -0.016,
+    0.0069
+   ],
+   "1.0": [
+    -0.0342,
+    0.0092
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "turn",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1825,
+  "gain_by_trust": {
+   "0.25": [
+    0.0018,
+    0.0018
+   ],
+   "0.5": [
+    -0.0003,
+    0.0035
+   ],
+   "0.75": [
+    -0.0063,
+    0.0053
+   ],
+   "1.0": [
+    -0.016,
+    0.0071
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "turn",
+  "facing_bet": true,
+  "error_ignoring_action": 0.183,
+  "gain_by_trust": {
+   "0.25": [
+    0.002,
+    0.0027
+   ],
+   "0.5": [
+    -0.005,
+    0.0054
+   ],
+   "0.75": [
+    -0.0208,
+    0.0082
+   ],
+   "1.0": [
+    -0.0456,
+    0.011
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "river",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1552,
+  "gain_by_trust": {
+   "0.25": [
+    0.0029,
+    0.0023
+   ],
+   "0.5": [
+    -0.0005,
+    0.0045
+   ],
+   "0.75": [
+    -0.0103,
+    0.0068
+   ],
+   "1.0": [
+    -0.0264,
+    0.0091
+   ]
+  }
+ },
+ {
+  "opponent": "maniac",
+  "street": "river",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1515,
+  "gain_by_trust": {
+   "0.25": [
+    0.0033,
+    0.0032
+   ],
+   "0.5": [
+    -0.0068,
+    0.0065
+   ],
+   "0.75": [
+    -0.0302,
+    0.0098
+   ],
+   "1.0": [
+    -0.0669,
+    0.0132
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "flop",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1989,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0012,
+    0.0014
+   ],
+   "0.5": [
+    -0.0048,
+    0.0028
+   ],
+   "0.75": [
+    -0.0107,
+    0.0043
+   ],
+   "1.0": [
+    -0.0193,
+    0.0057
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "flop",
+  "facing_bet": true,
+  "error_ignoring_action": 0.2017,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0043,
+    0.0025
+   ],
+   "0.5": [
+    -0.0163,
+    0.005
+   ],
+   "0.75": [
+    -0.0362,
+    0.0075
+   ],
+   "1.0": [
+    -0.0636,
+    0.0102
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "turn",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1825,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0017,
+    0.0018
+   ],
+   "0.5": [
+    -0.0071,
+    0.0035
+   ],
+   "0.75": [
+    -0.0162,
+    0.0053
+   ],
+   "1.0": [
+    -0.029,
+    0.007
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "turn",
+  "facing_bet": true,
+  "error_ignoring_action": 0.1841,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0057,
+    0.0029
+   ],
+   "0.5": [
+    -0.0224,
+    0.0058
+   ],
+   "0.75": [
+    -0.05,
+    0.0089
+   ],
+   "1.0": [
+    -0.0887,
+    0.0121
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "river",
+  "facing_bet": false,
+  "error_ignoring_action": 0.1552,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0029,
+    0.0022
+   ],
+   "0.5": [
+    -0.0119,
+    0.0045
+   ],
+   "0.75": [
+    -0.0271,
+    0.0067
+   ],
+   "1.0": [
+    -0.0483,
+    0.0091
+   ]
+  }
+ },
+ {
+  "opponent": "acts at random",
+  "street": "river",
+  "facing_bet": true,
+  "error_ignoring_action": 0.158,
+  "gain_by_trust": {
+   "0.25": [
+    -0.0081,
+    0.0033
+   ],
+   "0.5": [
+    -0.0321,
+    0.0067
+   ],
+   "0.75": [
+    -0.072,
+    0.0103
+   ],
+   "1.0": [
+    -0.1278,
+    0.0142
+   ]
+  }
+ }
+]

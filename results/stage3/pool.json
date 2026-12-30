@@ -1,0 +1,209 @@
+{
+ "stage": "prelims",
+ "seeds": "check",
+ "pairs": 25,
+ "hands": 1000,
+ "effort": "FULL",
+ "results": {
+  "bot.py v random": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    1.0,
+    0.8868323735554072,
+    1.0
+   ],
+   "chips_per_hand": [
+    143.05858,
+    134.44916321862198,
+    151.66799678137804
+   ],
+   "seconds_per_match": 5.625604721656455,
+   "slowest_s": 0.02651896399947873,
+   "decisions": 188821,
+   "repaired": 974,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.047562597507937676,
+   "crash": null
+  },
+  "bot.py v caller": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    1.0,
+    0.8868323735554072,
+    1.0
+   ],
+   "chips_per_hand": [
+    51.25378,
+    50.44923152625545,
+    52.058328473744545
+   ],
+   "seconds_per_match": 5.524337528841243,
+   "slowest_s": 0.007902835999630042,
+   "decisions": 250000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.3956122572259678,
+   "crash": null
+  },
+  "bot.py v template": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    1.0,
+    0.8868323735554072,
+    1.0
+   ],
+   "chips_per_hand": [
+    40.669740000000004,
+    39.98017940045132,
+    41.35930059954869
+   ],
+   "seconds_per_match": 6.9494662785957555,
+   "slowest_s": 0.014720690000103787,
+   "decisions": 250000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4626903387826572,
+   "crash": null
+  },
+  "bot.py v maniac": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    1.0,
+    0.8868323735554072,
+    1.0
+   ],
+   "chips_per_hand": [
+    143.63818,
+    136.11657168330146,
+    151.15978831669855
+   ],
+   "seconds_per_match": 5.895809916656035,
+   "slowest_s": 0.013028207000388647,
+   "decisions": 226781,
+   "repaired": 638,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1606224797251702,
+   "crash": null
+  },
+  "bot.py v tight": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    0.7,
+    0.5491624309498436,
+    0.8212079394205268
+   ],
+   "chips_per_hand": [
+    5.7665999999999995,
+    3.0820906775931114,
+    8.451109322406888
+   ],
+   "seconds_per_match": 3.7656638085520537,
+   "slowest_s": 0.010459142999025062,
+   "decisions": 125090,
+   "repaired": 45,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.17923104669772072,
+   "crash": null
+  },
+  "bot.py v bluff_heavy": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    0.98,
+    0.8606475748334694,
+    1.0
+   ],
+   "chips_per_hand": [
+    46.960559999999994,
+    43.082415704521594,
+    50.838704295478394
+   ],
+   "seconds_per_match": 6.654695806094351,
+   "slowest_s": 0.011856041001010453,
+   "decisions": 209693,
+   "repaired": 163,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.2933692948303952,
+   "crash": null
+  },
+  "bot.py v adaptive": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    0.96,
+    0.8357233478267307,
+    1.0
+   ],
+   "chips_per_hand": [
+    21.28498,
+    18.119869380957326,
+    24.450090619042676
+   ],
+   "seconds_per_match": 7.0003213834419515,
+   "slowest_s": 0.03278797500024666,
+   "decisions": 218831,
+   "repaired": 94,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.39511614508644977,
+   "crash": null
+  },
+  "bot.py v v01_prelims_check_call": {
+   "pairs": 25,
+   "matches": 50,
+   "win_rate": [
+    1.0,
+    0.8868323735554072,
+    1.0
+   ],
+   "chips_per_hand": [
+    51.25378,
+    50.44923152625545,
+    52.058328473744545
+   ],
+   "seconds_per_match": 5.524337528841243,
+   "slowest_s": 0.007902835999630042,
+   "decisions": 250000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.3956122572259678,
+   "crash": null
+  }
+ }
+}

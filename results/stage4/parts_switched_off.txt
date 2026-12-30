@@ -1,0 +1,11 @@
+                                                          v03_prelims_core                      regulars                      pot_odds                         tightbots.blueprint_bot:BlueprintBot         average
+as it is                                         100%    +94.3 [ +87,+102]       100%   +124.3 [ +51,+198]        92%    +70.7 [ +61, +81]        96%    +25.4 [ +21, +30]        96%    +75.6 [ +64, +87]   96.7%    +78.1
+OpponentModel.saw=lambda self, event: None;       25%   -117.2 ±  9.7           100%    -30.4 ± 21.6            96%    -29.8 ± 10.5            58%    -20.4 ±  5.2            96%     -4.2 ±  9.1       75.0%    -40.4
+PLAYER.update({k: Shape(STRANGER[k].high, S      100%     -4.7 ±  5.8           100%    -15.0 ± 10.5            96%     -4.8 ±  5.3            96%     +1.2 ±  3.1            96%     -0.5 ±  5.2       97.5%     -4.8
+EXPERT=False                                     100%     +1.0 ±  6.2           100%     -2.4 ±  4.1            92%     -0.8 ±  5.4            96%     -0.2 ±  1.9            88%    -62.9 ± 12.7       95.0%    -13.1
+TRUST=0.0                                         62%    -72.1 ± 10.4            38%   -140.1 ± 42.0            29%    -97.2 ±  9.0            25%    -43.3 ±  7.7            12%   -131.1 ± 15.2       33.3%    -96.8
+TUNING=Tuning(faith=0.0)                         100%    -27.0 ±  9.5           100%    -18.0 ±  9.5           100%     +2.8 ±  8.0            92%     +1.4 ±  5.1            92%    -12.7 ±  8.2       96.7%    -10.7
+TUNING=Tuning(ahead=False)                       100%     -9.1 ±  8.2           100%     -6.0 ± 11.5            92%    -39.2 ±  5.9           100%     -0.6 ±  4.4            96%     -5.2 ±  9.6       97.5%    -12.0
+SneakPeek.special_play=SpecialPlay                92%    -40.4 ±  8.4            88%    -79.9 ± 48.6            92%    -29.3 ± 10.8            88%    -14.2 ±  4.5            67%    -63.7 ± 11.4       85.0%    -45.5
+
+12 pairs of matches each, 'check' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

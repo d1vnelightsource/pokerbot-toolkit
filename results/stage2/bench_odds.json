@@ -1,0 +1,103 @@
+{
+ "hand_evaluations_per_s": 61593985,
+ "equity": [
+  {
+   "case": "Hold'em, before the flop",
+   "method": "table",
+   "median_ms": 0.031,
+   "p95_ms": 0.047,
+   "error_95": 0.001,
+   "trials": 0
+  },
+  {
+   "case": "Hold'em, river, 990 hands",
+   "method": "exact",
+   "median_ms": 0.091,
+   "p95_ms": 0.12,
+   "error_95": 0.0,
+   "trials": 990
+  },
+  {
+   "case": "Hold'em, turn, 1,035 hands x 46 cards",
+   "method": "exact",
+   "median_ms": 1.264,
+   "p95_ms": 1.333,
+   "error_95": 0.0,
+   "trials": 47610
+  },
+  {
+   "case": "Hold'em, flop, 1,081 hands x 1,081 boards",
+   "method": "exact",
+   "median_ms": 30.076,
+   "p95_ms": 35.961,
+   "error_95": 0.0,
+   "trials": 1168561
+  },
+  {
+   "case": "Hold'em, flop, 1 ms allowed",
+   "method": "sampled",
+   "median_ms": 1.128,
+   "p95_ms": 1.325,
+   "error_95": 0.0084,
+   "trials": 10275
+  },
+  {
+   "case": "Hold'em, flop, 2 ms allowed",
+   "method": "sampled",
+   "median_ms": 2.279,
+   "p95_ms": 2.349,
+   "error_95": 0.006,
+   "trials": 26105
+  },
+  {
+   "case": "Hold'em, flop, 4 ms allowed",
+   "method": "sampled",
+   "median_ms": 4.261,
+   "p95_ms": 4.433,
+   "error_95": 0.004,
+   "trials": 44609
+  },
+  {
+   "case": "Hold'em, flop, 10 ms allowed",
+   "method": "sampled",
+   "median_ms": 10.2,
+   "p95_ms": 10.341,
+   "error_95": 0.0028,
+   "trials": 115578
+  },
+  {
+   "case": "Hold'em, before the flop without a table, 2 ms allowed",
+   "method": "sampled",
+   "median_ms": 2.1,
+   "p95_ms": 2.45,
+   "error_95": 0.008,
+   "trials": 13618
+  },
+  {
+   "case": "Seven cards each, no board, 2 ms allowed",
+   "method": "sampled",
+   "median_ms": 2.082,
+   "p95_ms": 2.21,
+   "error_95": 0.004,
+   "trials": 24960
+  },
+  {
+   "case": "Omaha, flop, 4 ms allowed",
+   "method": "sampled",
+   "median_ms": 4.086,
+   "p95_ms": 4.4,
+   "error_95": 0.0296,
+   "trials": 1031
+  }
+ ],
+ "share_of_95%_intervals_that_hold": {
+  "Hold'em flop": 0.9685,
+  "Hold'em turn": 0.9845,
+  "Three hole cards, flop": 0.9665,
+  "Seven cards each": 1.0,
+  "Omaha, turn": 0.978
+ },
+ "range_strengths_flop_mean_error": 0.0457,
+ "range_strengths_flop_ms": 1.173,
+ "range_update_ms": 0.017
+}

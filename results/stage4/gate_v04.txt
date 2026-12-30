@@ -1,0 +1,59 @@
+1. Real engine: 24 matches, 0 with failures, slowest reply 26 ms, longest match 8.4 s
+  9 of 50 pairs, 41 s
+  20 of 50 pairs, 72 s
+  29 of 50 pairs, 107 s
+  38 of 50 pairs, 140 s
+  49 of 50 pairs, 176 s
+2. Current submission: 100 matches, won  99.0%  [92.0%, 100.0%], chips per hand   +88.6  [ +81.1,  +96.1]: better
+  5 of 25 pairs, 40 s
+  12 of 25 pairs, 70 s
+  17 of 25 pairs, 101 s
+  22 of 25 pairs, 134 s
+  6 of 25 pairs, 35 s
+  13 of 25 pairs, 67 s
+  22 of 25 pairs, 106 s
+3. strangers: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +183.2  [+123.6, +242.8]: better
+4.    matches won, compared with the current submission: +2.0% [-3.0%, +7.0%]
+  5 of 25 pairs, 36 s
+  13 of 25 pairs, 73 s
+  21 of 25 pairs, 113 s
+  5 of 25 pairs, 36 s
+  13 of 25 pairs, 73 s
+  21 of 25 pairs, 109 s
+3. trapper: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +102.1  [ +92.6, +111.6]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  2 of 25 pairs, 31 s
+  5 of 25 pairs, 63 s
+  9 of 25 pairs, 95 s
+  14 of 25 pairs, 129 s
+  20 of 25 pairs, 163 s
+  25 of 25 pairs, 207 s
+  5 of 25 pairs, 48 s
+  13 of 25 pairs, 95 s
+  21 of 25 pairs, 143 s
+3. over_bettor: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +228.9  [+215.3, +242.5]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  6 of 25 pairs, 31 s
+  15 of 25 pairs, 61 s
+  23 of 25 pairs, 94 s
+  10 of 25 pairs, 34 s
+  21 of 25 pairs, 65 s
+3. switcher: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +176.1  [+146.9, +205.3]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  5 of 25 pairs, 51 s
+  10 of 25 pairs, 81 s
+  16 of 25 pairs, 113 s
+  21 of 25 pairs, 150 s
+  5 of 25 pairs, 35 s
+  13 of 25 pairs, 67 s
+  21 of 25 pairs, 102 s
+3. small_ball: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +154.8  [+145.2, +164.3]: better
+4.    matches won, compared with the current submission: +2.0% [-3.0%, +7.0%]
+  5 of 25 pairs, 49 s
+  13 of 25 pairs, 100 s
+  18 of 25 pairs, 132 s
+  25 of 25 pairs, 181 s
+  15 of 25 pairs, 30 s
+3. exploiter: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +242.1  [+226.0, +258.1]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+ACCEPTED as v04_prelims_core2.py. It is now submit/bot.py.

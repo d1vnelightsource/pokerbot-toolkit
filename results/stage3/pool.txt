@@ -1,0 +1,17 @@
+bot.py against each opponent (95% intervals)
+
+opponent                     matches  match win rate          chips per hand             s/match   slowest fallbacks problems
+tight                             50   70.0%  [54.9%, 82.1%]     +5.8  [  +3.1,   +8.5]     3.77   10.5 ms         0        0
+adaptive                          50   96.0%  [83.6%, 100.0%]   +21.3  [ +18.1,  +24.5]     7.00   32.8 ms         0        0
+bluff_heavy                       50   98.0%  [86.1%, 100.0%]   +47.0  [ +43.1,  +50.8]     6.65   11.9 ms         0        0
+random                            50  100.0%  [88.7%, 100.0%]  +143.1  [+134.4, +151.7]     5.63   26.5 ms         0        0
+caller                            50  100.0%  [88.7%, 100.0%]   +51.3  [ +50.4,  +52.1]     5.52    7.9 ms         0        0
+template                          50  100.0%  [88.7%, 100.0%]   +40.7  [ +40.0,  +41.4]     6.95   14.7 ms         0        0
+maniac                            50  100.0%  [88.7%, 100.0%]  +143.6  [+136.1, +151.2]     5.90   13.0 ms         0        0
+v01_prelims_check_call            50  100.0%  [88.7%, 100.0%]   +51.3  [ +50.4,  +52.1]     5.52    7.9 ms         0        0
+
+Worst matchup: tight, 70.0% of matches won, +5.8 chips per hand.
+Significantly above 50% against 8 of 8 opponents.
+Slowest reply 32.8 ms, longest average match 7.00 s, 0 fallbacks.
+
+400 matches of 1,000 hands on 'check' seeds, full effort, 648 s (finished pairs are cached).

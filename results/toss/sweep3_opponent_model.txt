@@ -1,0 +1,6 @@
+                                                                   current                         tight                   bluff_heavy                      adaptive                      regulars                      pot_odds         average
+as it is                                          95%   +105.8 [ +72,+140]       100%    +45.1 [ +40, +50]       100%   +162.7 [+143,+183]       100%   +307.6 [+286,+330]        95%   +121.5 [ +40,+203]        60%    +16.4 [  +1, +32]   91.7%   +126.5
+OpponentModel.STRONG_WEIGHT=None                  55%    -73.8 ± 37.1           100%     +1.7 ±  4.1            95%    -36.1 ± 19.5           100%     -7.3 ± 17.6            95%     +4.2 ± 10.8            75%     +0.8 ± 12.6       86.7%    -18.4
+OpponentModel.STRONG_WEIGHT=None; OpponentM       75%    -45.9 ± 34.2           100%    -12.4 ±  5.5            90%    -42.6 ± 33.2           100%    -33.4 ± 26.8           100%    -10.3 ± 24.7            70%     -7.2 ± 17.8       89.2%    -25.3
+
+10 pairs of 500-hand matches each, 'tune' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

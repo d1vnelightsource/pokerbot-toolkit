@@ -1,0 +1,29 @@
+{
+  "stage": "prelims",
+  "matches": 250,
+  "distinct_matches": 250,
+  "hands_each": 1000,
+  "matches_with_failures": 0,
+  "failure_rate_95": [
+    0.0,
+    0.01513
+  ],
+  "failures": {},
+  "wins": 250,
+  "win_rate_95": [
+    0.985,
+    1.0
+  ],
+  "slowest_decision_s": 0.0337,
+  "longest_match_s": 10.666,
+  "mean_match_s": 6.549,
+  "reports_found": 250,
+  "decisions": 700552,
+  "ok": 700552,
+  "repaired": 0,
+  "fallback": 0,
+  "errors": 0,
+  "hard_stops": 0,
+  "rested": 0,
+  "wrapper_errors": 0
+}

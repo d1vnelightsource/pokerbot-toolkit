@@ -1,0 +1,369 @@
+{
+ "stage": "anaconda",
+ "seeds": "check",
+ "pairs": 12,
+ "hands": 1000,
+ "effort": "FULL",
+ "results": {
+  "anaconda.py v tight": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    90.54783333333334,
+    80.82046054301976,
+    100.27520612364692
+   ],
+   "fair_chips_per_hand": [
+    90.54783333333334,
+    80.82046054301976,
+    100.27520612364692
+   ],
+   "seconds_per_match": 5.7442095832408695,
+   "slowest_s": 0.03896159100077057,
+   "decisions": 71589,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.33291257376504235,
+   "crash": null
+  },
+  "anaconda.py v random": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    535.8265,
+    516.992501295637,
+    554.660498704363
+   ],
+   "fair_chips_per_hand": [
+    535.8265,
+    516.992501295637,
+    554.660498704363
+   ],
+   "seconds_per_match": 7.454553839453259,
+   "slowest_s": 0.021366807000958943,
+   "decisions": 89609,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": -0.11998773293068221,
+   "crash": null
+  },
+  "anaconda.py v caller": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    753.5557083333333,
+    741.8511790236229,
+    765.2602376430438
+   ],
+   "fair_chips_per_hand": [
+    753.5557083333333,
+    741.8511790236229,
+    765.2602376430438
+   ],
+   "seconds_per_match": 13.678823691098236,
+   "slowest_s": 0.018174621000071056,
+   "decisions": 140468,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": -0.4437641506093313,
+   "crash": null
+  },
+  "anaconda.py v template": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    487.88433333333336,
+    476.842852345703,
+    498.9258143209637
+   ],
+   "fair_chips_per_hand": [
+    487.88433333333336,
+    476.842852345703,
+    498.9258143209637
+   ],
+   "seconds_per_match": 13.17411513637065,
+   "slowest_s": 0.012492322999605676,
+   "decisions": 140813,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20494296970503711,
+   "crash": null
+  },
+  "anaconda.py v maniac": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    538.9696666666667,
+    514.1630814771593,
+    563.7762518561742
+   ],
+   "fair_chips_per_hand": [
+    538.9696666666667,
+    514.1630814771593,
+    563.7762518561742
+   ],
+   "seconds_per_match": 8.36598956983327,
+   "slowest_s": 0.027463611999337445,
+   "decisions": 104263,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.29597965246315106,
+   "crash": null
+  },
+  "anaconda.py v bluff_heavy": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    128.26183333333333,
+    110.75775561586285,
+    145.7659110508038
+   ],
+   "fair_chips_per_hand": [
+    128.26183333333333,
+    110.75775561586285,
+    145.7659110508038
+   ],
+   "seconds_per_match": 7.166948674866565,
+   "slowest_s": 0.020454187000723323,
+   "decisions": 91150,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4126372694408129,
+   "crash": null
+  },
+  "anaconda.py v adaptive": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    193.63625000000002,
+    172.58997694241586,
+    214.68252305758418
+   ],
+   "fair_chips_per_hand": [
+    193.63625000000002,
+    172.58997694241586,
+    214.68252305758418
+   ],
+   "seconds_per_match": 7.456882022141902,
+   "slowest_s": 0.04185433400016336,
+   "decisions": 87235,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.38750631791854906,
+   "crash": null
+  },
+  "anaconda.py v deceiver": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    98.501625,
+    89.4813864925311,
+    107.52186350746891
+   ],
+   "fair_chips_per_hand": [
+    98.501625,
+    89.4813864925311,
+    107.52186350746891
+   ],
+   "seconds_per_match": 10.237622544155633,
+   "slowest_s": 0.0189775839990034,
+   "decisions": 96933,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.16192755439753748,
+   "crash": null
+  },
+  "anaconda.py v pot_odds": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    60.22579166666667,
+    51.8965608856179,
+    68.55502244771544
+   ],
+   "fair_chips_per_hand": [
+    60.22579166666667,
+    51.8965608856179,
+    68.55502244771544
+   ],
+   "seconds_per_match": 8.627026396013358,
+   "slowest_s": 0.021589791000224068,
+   "decisions": 90487,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.2721861046731675,
+   "crash": null
+  },
+  "anaconda.py v regulars": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    111.10979166666665,
+    76.15873161592928,
+    146.06085171740403
+   ],
+   "fair_chips_per_hand": [
+    111.10979166666665,
+    76.15873161592928,
+    146.06085171740403
+   ],
+   "seconds_per_match": 8.527946321825539,
+   "slowest_s": 0.06061579800007166,
+   "decisions": 84923,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20846433702039413,
+   "crash": null
+  },
+  "anaconda.py v v01_anaconda_check_call": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    753.5557083333333,
+    741.8511790236229,
+    765.2602376430438
+   ],
+   "fair_chips_per_hand": [
+    753.5557083333333,
+    741.8511790236229,
+    765.2602376430438
+   ],
+   "seconds_per_match": 13.619038407950788,
+   "slowest_s": 0.010410112001409288,
+   "decisions": 140468,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": -0.4437641506093313,
+   "crash": null
+  },
+  "anaconda.py v bots.blueprint_bot:BlueprintBot": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    0.9583333333333334,
+    0.7257282752654968,
+    1.0
+   ],
+   "chips_per_hand": [
+    17.157333333333334,
+    13.059788545526134,
+    21.254878121140536
+   ],
+   "fair_chips_per_hand": [
+    17.157333333333334,
+    13.059788545526134,
+    21.254878121140536
+   ],
+   "seconds_per_match": 8.667768459824174,
+   "slowest_s": 0.01190107999900647,
+   "decisions": 95403,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.22281047303499135,
+   "crash": null
+  }
+ }
+}

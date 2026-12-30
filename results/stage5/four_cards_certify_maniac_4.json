@@ -1,0 +1,29 @@
+{
+  "stage": "omaha",
+  "matches": 40,
+  "distinct_matches": 40,
+  "hands_each": 1000,
+  "matches_with_failures": 0,
+  "failure_rate_95": [
+    0.0,
+    0.08762
+  ],
+  "failures": {},
+  "wins": 40,
+  "win_rate_95": [
+    0.912,
+    1.0
+  ],
+  "slowest_decision_s": 0.0339,
+  "longest_match_s": 11.848,
+  "mean_match_s": 11.528,
+  "reports_found": 40,
+  "decisions": 181715,
+  "ok": 181715,
+  "repaired": 0,
+  "fallback": 0,
+  "errors": 0,
+  "hard_stops": 0,
+  "rested": 0,
+  "wrapper_errors": 0
+}

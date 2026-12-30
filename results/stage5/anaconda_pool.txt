@@ -1,0 +1,21 @@
+anaconda.py against each opponent (95% intervals)
+
+opponent                     matches  match win rate          chips per hand             s/match   slowest fallbacks problems
+bots.blueprint_bot:BlueprintBot      24   95.8%  [72.6%, 100.0%]   +17.2  [ +13.1,  +21.3]     8.67   11.9 ms         0        0
+tight                             24  100.0%  [77.4%, 100.0%]   +90.5  [ +80.8, +100.3]     5.74   39.0 ms         0        0
+random                            24  100.0%  [77.4%, 100.0%]  +535.8  [+517.0, +554.7]     7.45   21.4 ms         0        0
+caller                            24  100.0%  [77.4%, 100.0%]  +753.6  [+741.9, +765.3]    13.68   18.2 ms         0        0
+template                          24  100.0%  [77.4%, 100.0%]  +487.9  [+476.8, +498.9]    13.17   12.5 ms         0        0
+maniac                            24  100.0%  [77.4%, 100.0%]  +539.0  [+514.2, +563.8]     8.37   27.5 ms         0        0
+bluff_heavy                       24  100.0%  [77.4%, 100.0%]  +128.3  [+110.8, +145.8]     7.17   20.5 ms         0        0
+adaptive                          24  100.0%  [77.4%, 100.0%]  +193.6  [+172.6, +214.7]     7.46   41.9 ms         0        0
+deceiver                          24  100.0%  [77.4%, 100.0%]   +98.5  [ +89.5, +107.5]    10.24   19.0 ms         0        0
+pot_odds                          24  100.0%  [77.4%, 100.0%]   +60.2  [ +51.9,  +68.6]     8.63   21.6 ms         0        0
+regulars                          24  100.0%  [77.4%, 100.0%]  +111.1  [ +76.2, +146.1]     8.53   60.6 ms         0        0
+v01_anaconda_check_call           24  100.0%  [77.4%, 100.0%]  +753.6  [+741.9, +765.3]    13.62   10.4 ms         0        0
+
+Worst matchup: bots.blueprint_bot:BlueprintBot, 95.8% of matches won, +17.2 chips per hand.
+Significantly above 50% against 12 of 12 opponents.
+Slowest reply 60.6 ms, longest average match 13.68 s, 0 fallbacks.
+
+288 matches of 1,000 hands on 'check' seeds, full effort, 834 s (finished pairs are cached).

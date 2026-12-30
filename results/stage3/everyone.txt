@@ -1,0 +1,13 @@
+Match win rate of each row against each column
+
+                    random      caller    template      maniac       tight bluff_heavy    adaptive    pot_odds   average  worst matchup
+pot_odds              100%        100%        100%        100%         70%        100%         95%           -       95%  tight (70%)
+tight                 100%        100%        100%        100%           -         85%         55%         30%       81%  pot_odds (30%)
+adaptive              100%        100%        100%        100%         45%         90%           -          5%       77%  pot_odds (5%)
+bluff_heavy           100%        100%        100%        100%         15%           -         10%          0%       61%  pot_odds (0%)
+maniac                100%         65%         85%           -          0%          0%          0%          0%       36%  tight (0%)
+random                   -         50%         90%          0%          0%          0%          0%          0%       20%  maniac (0%)
+caller                 50%           -         50%         35%          0%          0%          0%          0%       19%  tight (0%)
+template               10%         50%           -         15%          0%          0%          0%          0%       11%  tight (0%)
+
+560 matches of 1,000 hands on 'check' seeds, minimal effort, 274 s (finished pairs are cached).

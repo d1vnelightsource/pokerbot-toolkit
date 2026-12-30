@@ -1,0 +1,29 @@
+{
+  "stage": "anaconda",
+  "matches": 64,
+  "distinct_matches": 64,
+  "hands_each": 1000,
+  "matches_with_failures": 0,
+  "failure_rate_95": [
+    0.0,
+    0.05663
+  ],
+  "failures": {},
+  "wins": 60,
+  "win_rate_95": [
+    0.85,
+    0.975
+  ],
+  "slowest_decision_s": 0.1111,
+  "longest_match_s": 17.071,
+  "mean_match_s": 16.851,
+  "reports_found": 64,
+  "decisions": 230736,
+  "ok": 230736,
+  "repaired": 0,
+  "fallback": 0,
+  "errors": 0,
+  "hard_stops": 0,
+  "rested": 0,
+  "wrapper_errors": 0
+}

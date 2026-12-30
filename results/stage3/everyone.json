@@ -1,0 +1,1409 @@
+{
+ "stage": "prelims",
+ "seeds": "check",
+ "pairs": 10,
+ "hands": 1000,
+ "effort": "MINIMAL",
+ "results": {
+  "random v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.5,
+    0.26538628754971116,
+    0.7346137124502888
+   ],
+   "chips_per_hand": [
+    -10.37045,
+    -30.266849614616476,
+    9.525949614616474
+   ],
+   "seconds_per_match": 0.19155415667628403,
+   "slowest_s": 0.014374583000972052,
+   "decisions": 86440,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.15715854572580312,
+   "crash": null
+  },
+  "random v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.9,
+    0.6264234875636392,
+    1.0
+   ],
+   "chips_per_hand": [
+    46.468900000000005,
+    26.522177389086593,
+    66.41562261091342
+   ],
+   "seconds_per_match": 0.2269314179574394,
+   "slowest_s": 0.004162167000686168,
+   "decisions": 86440,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20426069840062466,
+   "crash": null
+  },
+  "random v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -396.82505000000003,
+    -422.19504749990676,
+    -371.4550525000933
+   ],
+   "seconds_per_match": 0.20916684310805067,
+   "slowest_s": 0.010062151999591151,
+   "decisions": 77952,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.12853794188757506,
+   "crash": null
+  },
+  "random v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -58.597,
+    -68.6806871718591,
+    -48.5133128281409
+   ],
+   "seconds_per_match": 0.09891356121133868,
+   "slowest_s": 0.0015436570010933792,
+   "decisions": 26886,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.011359638434501829,
+   "crash": null
+  },
+  "random v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -237.94355000000002,
+    -251.17365883004942,
+    -224.7134411699506
+   ],
+   "seconds_per_match": 0.16951157484381837,
+   "slowest_s": 0.0010201589993812377,
+   "decisions": 62832,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.08798135076598979,
+   "crash": null
+  },
+  "random v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -207.96665,
+    -223.68896729179747,
+    -192.2443327082025
+   ],
+   "seconds_per_match": 0.1991698075345994,
+   "slowest_s": 0.002212650999354082,
+   "decisions": 70206,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.09181396019472843,
+   "crash": null
+  },
+  "random v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -142.00465,
+    -154.9116106430695,
+    -129.0976893569305
+   ],
+   "seconds_per_match": 0.19818886263783497,
+   "slowest_s": 0.0010343600006308407,
+   "decisions": 72464,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.0437333421019398,
+   "crash": null
+  },
+  "caller v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.5,
+    0.3645457099612483,
+    0.6354542900387516
+   ],
+   "chips_per_hand": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds_per_match": 0.2278911305017573,
+   "slowest_s": 0.0012698500013357261,
+   "decisions": 100000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 1.0,
+   "crash": null
+  },
+  "caller v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.35,
+    0.1355483824319731,
+    0.6144516175680269
+   ],
+   "chips_per_hand": [
+    -9.15295,
+    -19.166540173641224,
+    0.8606401736412224
+   ],
+   "seconds_per_match": 0.276891954041821,
+   "slowest_s": 0.0029088320006849244,
+   "decisions": 129885,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.5295982837537208,
+   "crash": null
+  },
+  "caller v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -30.90425,
+    -33.31304777577736,
+    -28.495452224222642
+   ],
+   "seconds_per_match": 0.15618581674116286,
+   "slowest_s": 0.0013052680005785078,
+   "decisions": 62044,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.13315932073385295,
+   "crash": null
+  },
+  "caller v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -54.66435,
+    -59.1857544290993,
+    -50.1429455709007
+   ],
+   "seconds_per_match": 0.23630302768979164,
+   "slowest_s": 0.0013152949995856034,
+   "decisions": 108242,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4148806242041809,
+   "crash": null
+  },
+  "caller v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -80.6685,
+    -83.49800762288014,
+    -77.83899237711985
+   ],
+   "seconds_per_match": 0.2306174577985985,
+   "slowest_s": 0.001413581001543207,
+   "decisions": 98259,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.26417547793840646,
+   "crash": null
+  },
+  "caller v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -52.441700000000004,
+    -54.16427786631406,
+    -50.71912213368595
+   ],
+   "seconds_per_match": 0.2604414498411643,
+   "slowest_s": 0.0014413780008908361,
+   "decisions": 116493,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.39534689899910647,
+   "crash": null
+  },
+  "template v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.15,
+    0.0,
+    0.4207131048810879
+   ],
+   "chips_per_hand": [
+    -39.776650000000004,
+    -57.9242721775452,
+    -21.62902782245481
+   ],
+   "seconds_per_match": 1.297038489330771,
+   "slowest_s": 0.00238151099983952,
+   "decisions": 129885,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.5199859246115908,
+   "crash": null
+  },
+  "template v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -39.14345,
+    -41.324686779220215,
+    -36.96221322077979
+   ],
+   "seconds_per_match": 0.7007018079894806,
+   "slowest_s": 0.00219608900079038,
+   "decisions": 61935,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1680309738894069,
+   "crash": null
+  },
+  "template v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -76.91015,
+    -83.06789354494508,
+    -70.75240645505492
+   ],
+   "seconds_per_match": 1.1640416518055645,
+   "slowest_s": 0.004750824999064207,
+   "decisions": 107359,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.38301634342772983,
+   "crash": null
+  },
+  "template v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -77.33465,
+    -80.19718790843065,
+    -74.47211209156934
+   ],
+   "seconds_per_match": 1.0499157449512495,
+   "slowest_s": 0.0036963740003557177,
+   "decisions": 96746,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.30743699974015215,
+   "crash": null
+  },
+  "template v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -41.1777,
+    -42.68047574500642,
+    -39.674924254993584
+   ],
+   "seconds_per_match": 1.29467238823554,
+   "slowest_s": 0.002645643999130698,
+   "decisions": 116365,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4672003158070329,
+   "crash": null
+  },
+  "maniac v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -101.4641,
+    -114.51929506229594,
+    -88.40890493770407
+   ],
+   "seconds_per_match": 0.3772761850977986,
+   "slowest_s": 0.002418849999230588,
+   "decisions": 31751,
+   "repaired": 222,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.08613414377525441,
+   "crash": null
+  },
+  "maniac v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -375.59855,
+    -396.1626800748017,
+    -355.0344199251983
+   ],
+   "seconds_per_match": 1.2544158252984743,
+   "slowest_s": 0.003193477999957395,
+   "decisions": 82279,
+   "repaired": 1702,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.3838427122950153,
+   "crash": null
+  },
+  "maniac v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -377.86145,
+    -398.5872453962596,
+    -357.13565460374036
+   ],
+   "seconds_per_match": 1.382632488886975,
+   "slowest_s": 0.008273157998701208,
+   "decisions": 92509,
+   "repaired": 928,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.33456606332865013,
+   "crash": null
+  },
+  "maniac v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -144.66405,
+    -156.46542568520772,
+    -132.8626743147923
+   ],
+   "seconds_per_match": 1.0810863721956594,
+   "slowest_s": 0.002942436000012094,
+   "decisions": 76133,
+   "repaired": 341,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.17007524428716136,
+   "crash": null
+  },
+  "tight v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.85,
+    0.5792868951189121,
+    1.0
+   ],
+   "chips_per_hand": [
+    15.61225,
+    6.748842274295612,
+    24.475657725704387
+   ],
+   "seconds_per_match": 0.46093025614236466,
+   "slowest_s": 0.004345973000454251,
+   "decisions": 37383,
+   "repaired": 42,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20438794943743155,
+   "crash": null
+  },
+  "tight v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.55,
+    0.28976781384558153,
+    0.7935655194877518
+   ],
+   "chips_per_hand": [
+    6.048,
+    -1.7489386461746808,
+    13.84493864617468
+   ],
+   "seconds_per_match": 0.5487206570565831,
+   "slowest_s": 0.0019105980009044288,
+   "decisions": 41532,
+   "repaired": 49,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1784553065844311,
+   "crash": null
+  },
+  "tight v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.3,
+    0.08602876611642785,
+    0.5806379005502388
+   ],
+   "chips_per_hand": [
+    -4.71905,
+    -9.342862826585883,
+    -0.09523717341411775
+   ],
+   "seconds_per_match": 0.81804619452314,
+   "slowest_s": 0.003473896998912096,
+   "decisions": 62329,
+   "repaired": 27,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.15906999542780909,
+   "crash": null
+  },
+  "bluff_heavy v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.1,
+    0.0,
+    0.3735765124363608
+   ],
+   "chips_per_hand": [
+    -33.6744,
+    -43.44842069905873,
+    -23.900379300941264
+   ],
+   "seconds_per_match": 1.1914378883911012,
+   "slowest_s": 0.002804217001539655,
+   "decisions": 82663,
+   "repaired": 266,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4197397816226287,
+   "crash": null
+  },
+  "bluff_heavy v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.0,
+    0.0,
+    0.2667393090579195
+   ],
+   "chips_per_hand": [
+    -50.02355,
+    -55.53459639917615,
+    -44.51250360082385
+   ],
+   "seconds_per_match": 1.201327444958133,
+   "slowest_s": 0.003872883000440197,
+   "decisions": 82636,
+   "repaired": 108,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.28566685213431586,
+   "crash": null
+  },
+  "adaptive v pot_odds": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.05,
+    0.0,
+    0.32245686229159604
+   ],
+   "chips_per_hand": [
+    -24.31975,
+    -30.392501219080053,
+    -18.246998780919945
+   ],
+   "seconds_per_match": 1.715763687544677,
+   "slowest_s": 0.0034900299997389084,
+   "decisions": 88770,
+   "repaired": 68,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4253393473149578,
+   "crash": null
+  },
+  "caller v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.5,
+    0.26538628754971116,
+    0.7346137124502888
+   ],
+   "chips_per_hand": [
+    10.37045,
+    -9.525949614616474,
+    30.266849614616476
+   ],
+   "seconds_per_match": 0.18914644759752264,
+   "slowest_s": 0.004050749999805703,
+   "decisions": 97807,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.15715854572580312,
+   "crash": null
+  },
+  "template v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.1,
+    0.0,
+    0.3735765124363608
+   ],
+   "chips_per_hand": [
+    -46.468900000000005,
+    -66.41562261091342,
+    -26.522177389086593
+   ],
+   "seconds_per_match": 0.9617614038010288,
+   "slowest_s": 0.008468047999485862,
+   "decisions": 97797,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20426069840062466,
+   "crash": null
+  },
+  "maniac v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    396.82505000000003,
+    371.4550525000933,
+    422.19504749990676
+   ],
+   "seconds_per_match": 0.826895052058535,
+   "slowest_s": 0.003605248999519972,
+   "decisions": 71046,
+   "repaired": 3569,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.12853794188757506,
+   "crash": null
+  },
+  "tight v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    58.597,
+    48.5133128281409,
+    68.6806871718591
+   ],
+   "seconds_per_match": 0.36548364490217866,
+   "slowest_s": 0.001705569999103318,
+   "decisions": 34435,
+   "repaired": 177,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.011359638434501829,
+   "crash": null
+  },
+  "bluff_heavy v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    237.94355000000002,
+    224.7134411699506,
+    251.17365883004942
+   ],
+   "seconds_per_match": 0.7014661638388133,
+   "slowest_s": 0.001917775000038091,
+   "decisions": 63926,
+   "repaired": 1162,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.08798135076598979,
+   "crash": null
+  },
+  "adaptive v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    207.96665,
+    192.2443327082025,
+    223.68896729179747
+   ],
+   "seconds_per_match": 1.0907356037516365,
+   "slowest_s": 0.0025084940007218393,
+   "decisions": 72546,
+   "repaired": 785,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.09181396019472843,
+   "crash": null
+  },
+  "pot_odds v random": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    142.00465,
+    129.0976893569305,
+    154.9116106430695
+   ],
+   "seconds_per_match": 1.0091816633935196,
+   "slowest_s": 0.0030822210010228446,
+   "decisions": 75068,
+   "repaired": 405,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.0437333421019398,
+   "crash": null
+  },
+  "template v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.5,
+    0.3645457099612483,
+    0.6354542900387516
+   ],
+   "chips_per_hand": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds_per_match": 0.9586626431624609,
+   "slowest_s": 0.0027799340005003614,
+   "decisions": 100000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 1.0,
+   "crash": null
+  },
+  "maniac v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.65,
+    0.3855483824319731,
+    0.8644516175680269
+   ],
+   "chips_per_hand": [
+    9.15295,
+    -0.8606401736412224,
+    19.166540173641224
+   ],
+   "seconds_per_match": 0.9766448941410999,
+   "slowest_s": 0.0027037259987992,
+   "decisions": 100000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.5295982837537208,
+   "crash": null
+  },
+  "tight v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    30.90425,
+    28.495452224222642,
+    33.31304777577736
+   ],
+   "seconds_per_match": 0.6233038931083683,
+   "slowest_s": 0.0016126680002344074,
+   "decisions": 66696,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.13315932073385295,
+   "crash": null
+  },
+  "bluff_heavy v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    54.66435,
+    50.1429455709007,
+    59.1857544290993
+   ],
+   "seconds_per_match": 0.8963405756641805,
+   "slowest_s": 0.0016287319995171856,
+   "decisions": 93888,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4148806242041809,
+   "crash": null
+  },
+  "adaptive v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    80.6685,
+    77.83899237711985,
+    83.49800762288014
+   ],
+   "seconds_per_match": 1.1847112167640261,
+   "slowest_s": 0.002220217000285629,
+   "decisions": 89228,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.26417547793840646,
+   "crash": null
+  },
+  "pot_odds v caller": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    52.441700000000004,
+    50.71912213368595,
+    54.16427786631406
+   ],
+   "seconds_per_match": 1.316961786138745,
+   "slowest_s": 0.004433660000358941,
+   "decisions": 100000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.39534689899910647,
+   "crash": null
+  },
+  "maniac v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.85,
+    0.5792868951189121,
+    1.0
+   ],
+   "chips_per_hand": [
+    39.776650000000004,
+    21.62902782245481,
+    57.9242721775452
+   ],
+   "seconds_per_match": 1.2175211758355544,
+   "slowest_s": 0.0037641540002368856,
+   "decisions": 100000,
+   "repaired": 169,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.5199859246115908,
+   "crash": null
+  },
+  "tight v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    39.14345,
+    36.96221322077979,
+    41.324686779220215
+   ],
+   "seconds_per_match": 0.8701585335995332,
+   "slowest_s": 0.0030210200002329657,
+   "decisions": 66696,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1680309738894069,
+   "crash": null
+  },
+  "bluff_heavy v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    76.91015,
+    70.75240645505492,
+    83.06789354494508
+   ],
+   "seconds_per_match": 1.2195407831518423,
+   "slowest_s": 0.0032007649988372577,
+   "decisions": 93888,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.38301634342772983,
+   "crash": null
+  },
+  "adaptive v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    77.33465,
+    74.47211209156934,
+    80.19718790843065
+   ],
+   "seconds_per_match": 1.5146313191056833,
+   "slowest_s": 0.003718924999702722,
+   "decisions": 89220,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.30743699974015215,
+   "crash": null
+  },
+  "pot_odds v template": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    41.1777,
+    39.674924254993584,
+    42.68047574500642
+   ],
+   "seconds_per_match": 1.6335495644133515,
+   "slowest_s": 0.003123046999462531,
+   "decisions": 100000,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4672003158070329,
+   "crash": null
+  },
+  "tight v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    101.4641,
+    88.40890493770407,
+    114.51929506229594
+   ],
+   "seconds_per_match": 0.520279028290679,
+   "slowest_s": 0.002178312999603804,
+   "decisions": 44657,
+   "repaired": 157,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.08613414377525441,
+   "crash": null
+  },
+  "bluff_heavy v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    375.59855,
+    355.0344199251983,
+    396.1626800748017
+   ],
+   "seconds_per_match": 1.368584354381619,
+   "slowest_s": 0.005028094999943278,
+   "decisions": 91307,
+   "repaired": 1514,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.3838427122950153,
+   "crash": null
+  },
+  "adaptive v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    377.86145,
+    357.13565460374036,
+    398.5872453962596
+   ],
+   "seconds_per_match": 2.292647919795672,
+   "slowest_s": 0.004604526999173686,
+   "decisions": 107768,
+   "repaired": 764,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.33456606332865013,
+   "crash": null
+  },
+  "pot_odds v maniac": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    144.66405,
+    132.8626743147923,
+    156.46542568520772
+   ],
+   "seconds_per_match": 1.6621432937120517,
+   "slowest_s": 0.003816745998847182,
+   "decisions": 90213,
+   "repaired": 250,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.17007524428716136,
+   "crash": null
+  },
+  "bluff_heavy v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.15,
+    0.0,
+    0.4207131048810879
+   ],
+   "chips_per_hand": [
+    -15.61225,
+    -24.475657725704387,
+    -6.748842274295612
+   ],
+   "seconds_per_match": 0.35830488744477407,
+   "slowest_s": 0.005202450998694985,
+   "decisions": 29231,
+   "repaired": 96,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20438794943743155,
+   "crash": null
+  },
+  "adaptive v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.45,
+    0.20643448051224822,
+    0.7102321861544184
+   ],
+   "chips_per_hand": [
+    -6.048,
+    -13.84493864617468,
+    1.7489386461746808
+   ],
+   "seconds_per_match": 0.6074695378834803,
+   "slowest_s": 0.002516583999749855,
+   "decisions": 32034,
+   "repaired": 28,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1784553065844311,
+   "crash": null
+  },
+  "pot_odds v tight": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.7,
+    0.41936209944976116,
+    0.9139712338835722
+   ],
+   "chips_per_hand": [
+    4.71905,
+    0.09523717341411775,
+    9.342862826585883
+   ],
+   "seconds_per_match": 0.9477944051066516,
+   "slowest_s": 0.0027576930006034672,
+   "decisions": 49890,
+   "repaired": 22,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.15906999542780909,
+   "crash": null
+  },
+  "adaptive v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.9,
+    0.6264234875636392,
+    1.0
+   ],
+   "chips_per_hand": [
+    33.6744,
+    23.900379300941264,
+    43.44842069905873
+   ],
+   "seconds_per_match": 1.9283102192509431,
+   "slowest_s": 0.004197859001578763,
+   "decisions": 86253,
+   "repaired": 251,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4197397816226287,
+   "crash": null
+  },
+  "pot_odds v bluff_heavy": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    1.0,
+    0.7332606909420805,
+    1.0
+   ],
+   "chips_per_hand": [
+    50.02355,
+    44.51250360082385,
+    55.53459639917615
+   ],
+   "seconds_per_match": 1.6859155951859974,
+   "slowest_s": 0.00353590700069617,
+   "decisions": 83649,
+   "repaired": 63,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.28566685213431586,
+   "crash": null
+  },
+  "pot_odds v adaptive": {
+   "pairs": 10,
+   "matches": 20,
+   "win_rate": [
+    0.95,
+    0.677543137708404,
+    1.0
+   ],
+   "chips_per_hand": [
+    24.31975,
+    18.246998780919945,
+    30.392501219080053
+   ],
+   "seconds_per_match": 1.6604388758884852,
+   "slowest_s": 0.0036221570007910486,
+   "decisions": 87144,
+   "repaired": 44,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.4253393473149578,
+   "crash": null
+  }
+ }
+}

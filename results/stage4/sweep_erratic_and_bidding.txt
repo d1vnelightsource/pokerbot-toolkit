@@ -1,0 +1,9 @@
+                                                         v04_prelims_core2                      regulars                      pot_odds                        maniac         average
+as it is                                          29%    -30.5 [ -48, -13]       100%   +125.1 [ +67,+183]       100%    +68.0 [ +62, +75]       100%   +603.3 [+583,+624]   82.3%   +191.5
+ERRATIC=False                                     54%    +32.2 ± 19.5           100%     +0.8 ±  7.3           100%     -1.8 ±  4.4           100%    -18.3 ± 17.2       88.5%     +3.2
+Auctioneer.SHARES=((0.0,0.07),(0.30,0.17),(       21%    +13.0 ± 22.1           100%     -3.3 ±  6.3           100%     +0.0 ±  0.0           100%     -7.3 ± 15.0       80.2%     +0.6
+Auctioneer.SHARES=((0.0,0.15),(0.30,0.40),(       29%     -4.0 ± 25.3           100%     -4.2 ±  7.1           100%     +0.0 ±  0.0           100%     +0.1 ± 12.0       82.3%     -2.0
+Auctioneer.SHARES=((0.0,0.10),(0.30,0.25),(       38%    +11.4 ± 24.9           100%     +0.5 ±  2.1           100%     +0.0 ±  0.0           100%     +1.7 ±  7.9       84.4%     +3.4
+Auctioneer.SHARES=((0.0,0.5),(0.30,0.7),(0.       29%    -21.8 ± 19.0           100%     +0.3 ±  8.3           100%     +0.0 ±  0.0           100%     -8.7 ±  9.0       82.3%     -7.5
+
+12 pairs of matches each, 'tune' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

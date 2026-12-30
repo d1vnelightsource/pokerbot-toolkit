@@ -1,0 +1,8 @@
+                                                          v03_prelims_core                      regulars                      pot_odds                         tight         average
+as it is                                         100%    +89.0 [ +79, +99]       100%   +127.7 [ +68,+187]       100%    +62.3 [ +57, +68]        96%    +26.2 [ +21, +32]   99.0%    +76.3
+TUNING=Tuning(ahead=False)                       100%     -6.6 ±  7.5           100%     -2.0 ±  8.8           100%    -34.3 ±  5.2           100%     +3.4 ±  4.7      100.0%     -9.9
+TUNING=Tuning(shaky=0.01)                        100%     -0.4 ±  8.2           100%     +5.3 ±  5.3           100%     +1.7 ±  6.7            96%     -1.1 ±  3.6       99.0%     +1.4
+TRUST=0.95                                       100%     +2.3 ±  7.1           100%     +3.7 ±  3.2           100%     +3.4 ±  4.8           100%     +0.5 ±  2.7      100.0%     +2.5
+TRUST=0.95; TUNING=Tuning(shaky=0.01)            100%     -0.0 ±  8.3           100%     -1.8 ±  4.8           100%     +0.6 ±  5.5            96%     +0.3 ±  4.0       99.0%     -0.2
+
+12 pairs of matches each, 'tune' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

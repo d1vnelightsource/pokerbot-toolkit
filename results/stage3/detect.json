@@ -1,0 +1,63 @@
+{
+ "calls bets that are 5 points too expensive": {
+  "pairs": 40,
+  "healthy_bot_wins": [
+   0.5625,
+   0.48897841158153166,
+   0.6300692074660874
+  ],
+  "healthy_bot_chips": [
+   2.2156875,
+   1.7946001428678824,
+   2.6367748571321177
+  ],
+  "clear_after_pairs": 5,
+  "luck_removed": 0.9501285986008725
+ },
+ "calls bets that are 15 points too expensive": {
+  "pairs": 40,
+  "healthy_bot_wins": [
+   0.85,
+   0.7514143014272259,
+   0.9152523652394409
+  ],
+  "healthy_bot_chips": [
+   8.8424,
+   7.707351336698677,
+   9.977448663301322
+  ],
+  "clear_after_pairs": 5,
+  "luck_removed": 0.8325926584228958
+ },
+ "value-bets too rarely": {
+  "pairs": 40,
+  "healthy_bot_wins": [
+   0.4875,
+   0.4074772793385662,
+   0.5687131968519099
+  ],
+  "healthy_bot_chips": [
+   -1.23685,
+   -1.959985421714243,
+   -0.5137145782857571
+  ],
+  "clear_after_pairs": 15,
+  "luck_removed": 0.7968188236413661
+ },
+ "never raises": {
+  "pairs": 40,
+  "healthy_bot_wins": [
+   0.7,
+   0.5997384921821961,
+   0.7812138887701848
+  ],
+  "healthy_bot_chips": [
+   2.049375,
+   1.1882956462459957,
+   2.9104543537540044
+  ],
+  "clear_after_pairs": 9,
+  "luck_removed": 0.48804742609025087
+ },
+ "seconds": 241
+}

@@ -1,0 +1,9 @@
+                                                         v02_anaconda_core                      regulars                      pot_oddsbots.blueprint_bot:BlueprintBot         average
+as it is                                         100%   +116.2 [ +87,+146]        83%   +103.6 [ +15,+192]       100%    +62.5 [ +49, +76]        67%     +0.9 [  -6,  +8]   87.5%    +70.8
+Anaconda.people=None; Anaconda.shapes=None        50%   -116.2 ± 29.7           100%     +9.2 ± 21.3           100%    +21.9 ± 25.4            50%     -1.6 ±  7.7       75.0%    -21.7
+TUNING=Tuning(faith=0.0)                         100%    -15.8 ± 23.7            75%    -13.6 ± 25.8            67%    -41.9 ± 26.0            33%    -10.0 ±  5.2       68.8%    -20.3
+Exchanger.AHEAD=False                             83%    -49.0 ± 64.2            75%    -31.0 ± 25.4            75%    -23.8 ± 16.8            33%     -1.6 ±  7.5       66.7%    -26.4
+EXPERT=False                                      83%    -38.3 ± 85.8            92%     -5.0 ± 19.7           100%     +3.3 ± 23.4            33%     -6.9 ± 11.2       77.1%    -11.7
+AnacondaKnowledge.SOFT=0.1                        83%    -40.7 ± 66.7            92%    -15.0 ± 24.5            92%     -7.1 ± 35.6            58%     +1.8 ± 14.3       81.2%    -15.3
+
+6 pairs of matches each, 'tune' seeds, minimal effort. First row: win rate, and chips per hand with the luck of the deal removed [95% interval]. Other rows: win rate, and the same chips compared with the first row.

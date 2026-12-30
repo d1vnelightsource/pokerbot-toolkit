@@ -1,0 +1,92 @@
+1. Real engine: 24 matches, 0 with failures, slowest reply 30 ms, longest match 8.4 s
+  1 of 50 pairs, 49 s
+  5 of 50 pairs, 97 s
+  9 of 50 pairs, 153 s
+  13 of 50 pairs, 215 s
+  17 of 50 pairs, 263 s
+  21 of 50 pairs, 312 s
+  25 of 50 pairs, 367 s
+  29 of 50 pairs, 431 s
+  33 of 50 pairs, 492 s
+  37 of 50 pairs, 546 s
+  41 of 50 pairs, 597 s
+  45 of 50 pairs, 657 s
+  49 of 50 pairs, 709 s
+2. Current submission: 100 matches, won  94.0%  [85.4%, 99.3%], chips per hand   +78.7  [ +69.8,  +87.5]: better
+  5 of 25 pairs, 34 s
+  9 of 25 pairs, 65 s
+  14 of 25 pairs, 100 s
+  19 of 25 pairs, 135 s
+  25 of 25 pairs, 168 s
+  2 of 25 pairs, 36 s
+  6 of 25 pairs, 77 s
+  12 of 25 pairs, 118 s
+  17 of 25 pairs, 158 s
+  20 of 25 pairs, 193 s
+  23 of 25 pairs, 226 s
+3. strangers: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +126.8  [ +85.1, +168.4]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  5 of 25 pairs, 40 s
+  13 of 25 pairs, 78 s
+  21 of 25 pairs, 115 s
+  5 of 25 pairs, 54 s
+  11 of 25 pairs, 85 s
+  16 of 25 pairs, 122 s
+  20 of 25 pairs, 154 s
+  25 of 25 pairs, 192 s
+3. trapper: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +112.6  [+100.4, +124.8]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  1 of 25 pairs, 31 s
+  5 of 25 pairs, 68 s
+  9 of 25 pairs, 100 s
+  13 of 25 pairs, 132 s
+  19 of 25 pairs, 167 s
+  23 of 25 pairs, 200 s
+  1 of 25 pairs, 44 s
+  5 of 25 pairs, 90 s
+  9 of 25 pairs, 134 s
+  13 of 25 pairs, 177 s
+  17 of 25 pairs, 217 s
+  21 of 25 pairs, 264 s
+  25 of 25 pairs, 310 s
+3. over_bettor: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +199.9  [+182.9, +216.8]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  5 of 25 pairs, 31 s
+  12 of 25 pairs, 66 s
+  21 of 25 pairs, 102 s
+  4 of 25 pairs, 31 s
+  7 of 25 pairs, 61 s
+  11 of 25 pairs, 100 s
+  15 of 25 pairs, 130 s
+  20 of 25 pairs, 168 s
+  24 of 25 pairs, 201 s
+3. switcher: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +204.9  [+170.3, +239.5]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  3 of 25 pairs, 32 s
+  9 of 25 pairs, 79 s
+  14 of 25 pairs, 113 s
+  18 of 25 pairs, 145 s
+  22 of 25 pairs, 180 s
+  1 of 25 pairs, 37 s
+  5 of 25 pairs, 73 s
+  9 of 25 pairs, 108 s
+  13 of 25 pairs, 143 s
+  17 of 25 pairs, 175 s
+  21 of 25 pairs, 211 s
+  25 of 25 pairs, 244 s
+3. small_ball: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +190.1  [+176.4, +203.9]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  5 of 25 pairs, 50 s
+  10 of 25 pairs, 84 s
+  17 of 25 pairs, 138 s
+  22 of 25 pairs, 168 s
+  1 of 25 pairs, 39 s
+  5 of 25 pairs, 80 s
+  9 of 25 pairs, 120 s
+  13 of 25 pairs, 157 s
+  17 of 25 pairs, 195 s
+  21 of 25 pairs, 233 s
+  25 of 25 pairs, 267 s
+3. exploiter: 50 matches, won 100.0%  [87.1%, 100.0%], chips per hand  +256.4  [+241.6, +271.2]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+ACCEPTED as v03_toss_core2.py. It is now toss.py.

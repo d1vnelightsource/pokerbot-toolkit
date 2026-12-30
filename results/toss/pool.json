@@ -1,0 +1,369 @@
+{
+ "stage": "toss",
+ "seeds": "check",
+ "pairs": 12,
+ "hands": 1000,
+ "effort": "FULL",
+ "results": {
+  "toss.py v tight": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    0.9583333333333334,
+    0.7257282752654968,
+    1.0
+   ],
+   "chips_per_hand": [
+    41.39554166666667,
+    27.808273138865744,
+    54.98281019446759
+   ],
+   "fair_chips_per_hand": [
+    42.53953465821001,
+    29.57265658912865,
+    55.50641272729137
+   ],
+   "seconds_per_match": 2.2807409716718516,
+   "slowest_s": 0.01735470500170777,
+   "decisions": 22307,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.15247698894816375,
+   "crash": null
+  },
+  "toss.py v random": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    326.2740833333333,
+    307.0027759590978,
+    345.5453907075688
+   ],
+   "fair_chips_per_hand": [
+    325.2034230162086,
+    303.9901253805532,
+    346.416720651864
+   ],
+   "seconds_per_match": 6.983352423084777,
+   "slowest_s": 0.021958085999358445,
+   "decisions": 68484,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.018067145514208627,
+   "crash": null
+  },
+  "toss.py v caller": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    846.8589583333334,
+    828.0254561850095,
+    865.6924604816572
+   ],
+   "fair_chips_per_hand": [
+    846.6733571910236,
+    828.856161607657,
+    864.4905527743902
+   ],
+   "seconds_per_match": 15.589468229490649,
+   "slowest_s": 0.016195549000258325,
+   "decisions": 119552,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.06606010831510156,
+   "crash": null
+  },
+  "toss.py v template": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    728.34525,
+    704.1230742092822,
+    752.5674257907177
+   ],
+   "fair_chips_per_hand": [
+    732.7166759661294,
+    709.299493867398,
+    756.1338580648608
+   ],
+   "seconds_per_match": 16.692745925498155,
+   "slowest_s": 0.022679263000100036,
+   "decisions": 119588,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.23465880795383265,
+   "crash": null
+  },
+  "toss.py v maniac": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    609.7217083333334,
+    584.3704910827286,
+    635.0729255839382
+   ],
+   "fair_chips_per_hand": [
+    627.044631964852,
+    605.4900809932819,
+    648.599182936422
+   ],
+   "seconds_per_match": 11.794773574621635,
+   "slowest_s": 0.019491139999445295,
+   "decisions": 108748,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.31404494936512295,
+   "crash": null
+  },
+  "toss.py v bluff_heavy": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    164.77925000000002,
+    144.3905804497304,
+    185.16791955026963
+   ],
+   "fair_chips_per_hand": [
+    170.85005442477097,
+    153.19787912153367,
+    188.50222972800827
+   ],
+   "seconds_per_match": 9.8162235127038,
+   "slowest_s": 0.017761293998773908,
+   "decisions": 81770,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.27212870028840364,
+   "crash": null
+  },
+  "toss.py v adaptive": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    285.28383333333335,
+    265.83250040337884,
+    304.73516626328785
+   ],
+   "fair_chips_per_hand": [
+    287.0233562795102,
+    268.61739064029666,
+    305.42932191872376
+   ],
+   "seconds_per_match": 10.585422160377144,
+   "slowest_s": 0.021025452000685618,
+   "decisions": 89328,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.23691706285921732,
+   "crash": null
+  },
+  "toss.py v deceiver": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    133.784875,
+    124.03574117589885,
+    143.53400882410114
+   ],
+   "fair_chips_per_hand": [
+    134.10424860288936,
+    124.61059042051943,
+    143.59790678525928
+   ],
+   "seconds_per_match": 12.496504344421737,
+   "slowest_s": 0.024556307998864213,
+   "decisions": 84431,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.18157860645429602,
+   "crash": null
+  },
+  "toss.py v pot_odds": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    0.7083333333333334,
+    0.4957412080397222,
+    0.861401649103135
+   ],
+   "chips_per_hand": [
+    19.971958333333333,
+    7.795406440107161,
+    32.14851022655951
+   ],
+   "fair_chips_per_hand": [
+    18.997889384689923,
+    6.547263060078436,
+    31.44851570930141
+   ],
+   "seconds_per_match": 11.976041208061512,
+   "slowest_s": 0.02698123099980876,
+   "decisions": 91831,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.45668200891991195,
+   "crash": null
+  },
+  "toss.py v regulars": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    103.03979166666666,
+    25.059630992476812,
+    181.0199523408565
+   ],
+   "fair_chips_per_hand": [
+    103.05108475841261,
+    24.953493922951722,
+    181.14867559387352
+   ],
+   "seconds_per_match": 9.404833326926186,
+   "slowest_s": 0.01793029899999965,
+   "decisions": 74815,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.20154867654179986,
+   "crash": null
+  },
+  "toss.py v v02_toss_core": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    91.45291666666667,
+    75.45596906071914,
+    107.44986427261419
+   ],
+   "fair_chips_per_hand": [
+    93.30949829281184,
+    77.2599292615438,
+    109.35906732407987
+   ],
+   "seconds_per_match": 9.51918571467354,
+   "slowest_s": 0.01689522900051088,
+   "decisions": 84721,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.33985134608541534,
+   "crash": null
+  },
+  "toss.py v bots.blueprint_bot:BlueprintBot": {
+   "pairs": 12,
+   "matches": 24,
+   "win_rate": [
+    1.0,
+    0.7742635058501336,
+    1.0
+   ],
+   "chips_per_hand": [
+    58.952916666666674,
+    51.61811647423605,
+    66.2877168590973
+   ],
+   "fair_chips_per_hand": [
+    59.055629134073286,
+    52.47726227916672,
+    65.63399598897985
+   ],
+   "seconds_per_match": 8.536862906940618,
+   "slowest_s": 0.021795085000121617,
+   "decisions": 70408,
+   "repaired": 0,
+   "fallback": 0,
+   "errors": 0,
+   "hard_stops": 0,
+   "problems": 0,
+   "their_problems": 0,
+   "luck_removed": 0.1684195005653828,
+   "crash": null
+  }
+ }
+}

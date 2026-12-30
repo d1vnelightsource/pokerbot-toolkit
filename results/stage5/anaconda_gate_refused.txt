@@ -1,0 +1,36 @@
+1. Real engine: 24 matches, 0 with failures, slowest reply 29 ms, longest match 9.3 s
+  1 of 50 pairs, 32 s
+  5 of 50 pairs, 66 s
+  9 of 50 pairs, 100 s
+  13 of 50 pairs, 132 s
+  17 of 50 pairs, 167 s
+  21 of 50 pairs, 202 s
+  25 of 50 pairs, 236 s
+  29 of 50 pairs, 270 s
+  33 of 50 pairs, 307 s
+  37 of 50 pairs, 342 s
+  41 of 50 pairs, 376 s
+  45 of 50 pairs, 410 s
+  49 of 50 pairs, 442 s
+2. Current submission: 100 matches, won  88.0%  [78.3%, 94.7%], chips per hand   +88.6  [ +77.0, +100.1]: better
+  5 of 25 pairs, 41 s
+  11 of 25 pairs, 73 s
+  17 of 25 pairs, 112 s
+  21 of 25 pairs, 151 s
+  5 of 25 pairs, 46 s
+  13 of 25 pairs, 96 s
+  19 of 25 pairs, 126 s
+  24 of 25 pairs, 159 s
+3. strangers: 50 matches, won  98.0%  [84.4%, 100.0%], chips per hand  +142.1  [+106.4, +177.7]: better
+4.    matches won, compared with the current submission: +0.0% [+0.0%, +0.0%]
+  3 of 25 pairs, 32 s
+  9 of 25 pairs, 70 s
+  15 of 25 pairs, 102 s
+  21 of 25 pairs, 140 s
+  5 of 25 pairs, 45 s
+  9 of 25 pairs, 77 s
+  15 of 25 pairs, 108 s
+  21 of 25 pairs, 148 s
+3. trapper: 50 matches, won  70.0%  [53.5%, 83.5%], chips per hand   +13.0  [  +7.3,  +18.6]: better
+4.    matches won, compared with the current submission: -26.0% [-38.7%, -13.3%]
+  4 of 25 pairs, 33 s

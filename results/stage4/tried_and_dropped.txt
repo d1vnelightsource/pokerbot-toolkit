@@ -1,0 +1,7 @@
+Third theory "their actions mean nothing" (tools/sweep.py, 12 pairs, tune seeds): switched off, the bot won 54% of
+matches against v04 instead of 29%, a difference of 32.2 +- 19.5 chips a hand. It gained 18 +- 17 against the maniac.
+
+Lead lock (Limits.ranking_by_wins) against the same bot without it, 80 matches each, tune seeds:
+  lock only:              won 84% [74%, 90%], chips per hand  -7.3 [-12.7, -1.8]
+  lock and risk pricing:  won 79% [69%, 86%], chips per hand -11.9 [-18.7, -5.0]
+Risk pricing on top of the lock, against lock only, 100 matches: won 45% [37%, 53%].

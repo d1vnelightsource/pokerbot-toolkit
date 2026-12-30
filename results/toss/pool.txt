@@ -1,0 +1,21 @@
+toss.py against each opponent (95% intervals)
+
+opponent                     matches  match win rate          chips per hand             s/match   slowest fallbacks problems
+pot_odds                          24   70.8%  [49.6%, 86.1%]    +20.0  [  +7.8,  +32.1]    11.98   27.0 ms         0        0
+tight                             24   95.8%  [72.6%, 100.0%]   +41.4  [ +27.8,  +55.0]     2.28   17.4 ms         0        0
+random                            24  100.0%  [77.4%, 100.0%]  +326.3  [+307.0, +345.5]     6.98   22.0 ms         0        0
+caller                            24  100.0%  [77.4%, 100.0%]  +846.9  [+828.0, +865.7]    15.59   16.2 ms         0        0
+template                          24  100.0%  [77.4%, 100.0%]  +728.3  [+704.1, +752.6]    16.69   22.7 ms         0        0
+maniac                            24  100.0%  [77.4%, 100.0%]  +609.7  [+584.4, +635.1]    11.79   19.5 ms         0        0
+bluff_heavy                       24  100.0%  [77.4%, 100.0%]  +164.8  [+144.4, +185.2]     9.82   17.8 ms         0        0
+adaptive                          24  100.0%  [77.4%, 100.0%]  +285.3  [+265.8, +304.7]    10.59   21.0 ms         0        0
+deceiver                          24  100.0%  [77.4%, 100.0%]  +133.8  [+124.0, +143.5]    12.50   24.6 ms         0        0
+regulars                          24  100.0%  [77.4%, 100.0%]  +103.0  [ +25.1, +181.0]     9.40   17.9 ms         0        0
+v02_toss_core                     24  100.0%  [77.4%, 100.0%]   +91.5  [ +75.5, +107.4]     9.52   16.9 ms         0        0
+bots.blueprint_bot:BlueprintBot      24  100.0%  [77.4%, 100.0%]   +59.0  [ +51.6,  +66.3]     8.54   21.8 ms         0        0
+
+Worst matchup: pot_odds, 70.8% of matches won, +20.0 chips per hand.
+Significantly above 50% against 11 of 12 opponents.
+Slowest reply 27.0 ms, longest average match 16.69 s, 0 fallbacks.
+
+288 matches of 1,000 hands on 'check' seeds, full effort, 1102 s (finished pairs are cached).

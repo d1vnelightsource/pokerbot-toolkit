@@ -1,0 +1,15 @@
+1. Real engine: 12 matches, 0 with failures, slowest reply 20 ms, longest match 11.5 s
+2. Current submission: 20 matches, won 100.0%  [69.6%, 100.0%], chips per hand  +718.7  [+691.9, +745.4]: better
+3. strangers: 24 matches, won  91.7%  [64.5%, 100.0%], chips per hand   +77.0  [ +25.8, +128.3]: better
+4.    matches won, compared with the current submission: +91.7% [+76.8%, +106.6%]
+3. trapper: 12 matches, won 100.0%  [51.9%, 100.0%], chips per hand   +59.5  [ +40.2,  +78.8]: better
+4.    matches won, compared with the current submission: +100.0% [+100.0%, +100.0%]
+3. over_bettor: 12 matches, won 100.0%  [51.9%, 100.0%], chips per hand   +92.4  [ +68.6, +116.2]: better
+4.    matches won, compared with the current submission: +100.0% [+100.0%, +100.0%]
+3. switcher: 12 matches, won  91.7%  [43.8%, 100.0%], chips per hand  +123.9  [ +83.4, +164.3]: better
+4.    matches won, compared with the current submission: +50.0% [-6.5%, +106.5%]
+3. small_ball: 12 matches, won  91.7%  [43.8%, 100.0%], chips per hand   +53.9  [ +31.6,  +76.1]: better
+4.    matches won, compared with the current submission: +91.7% [+65.9%, +117.4%]
+3. exploiter: 12 matches, won 100.0%  [51.9%, 100.0%], chips per hand  +111.4  [ +80.2, +142.7]: better
+4.    matches won, compared with the current submission: +100.0% [+100.0%, +100.0%]
+ACCEPTED as v02_mygame_core.py. It is now mygame.py.
